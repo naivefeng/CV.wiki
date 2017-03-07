@@ -26,10 +26,8 @@
 
 以下均为我熟练使用的技能
 
-- UI开发：WPF/QT
-- Web开发：ASP.Net
-- 前端框架：Bootstrap/AngularJS
-- 前端工具：Nuget
-- 数据库相关：PgSQL
+- 熟悉语言：C#/C++
+- UI开发：WPF
+- 数据库相关：SQL Server/PostgreSQL
 - 版本管理、文档和自动化部署工具：TFS/Git
 - 测试：自动化测试
